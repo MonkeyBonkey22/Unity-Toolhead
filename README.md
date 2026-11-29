@@ -24,7 +24,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |M3x16 SHCS|2|Belt clamps
 |M3x40 SHCS|4|3628 fan & duct mounting
 |M3x20 SHCS|4|Main body to MGN12H
-|M3x12 SHCS|3|HEF Mount / Probe mount
+|M3x12 SHCS|1|Probe mount
 |M2.5x14 SHCS|4|HEF Mounting
 |M2.5 OD4 Heatset Insert|4|HEF Mounting
 |M3 OD5 L4 Heatset Insert|11|PC fan / Probe / HEF
@@ -40,10 +40,11 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - M3 Hex Nut (x1)
 	 - M3 Washer (x1)
 
-### Hotend Mounting
+### Hotend & HEF Mounting
  - Chube Air
 	 - M3x35 SHCS (x4)
 	 - M3 Washer (x4)
+	 - M3x12 SHCS (x2)
 ----
 ## Thanks to:
 [Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration
