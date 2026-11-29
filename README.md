@@ -8,7 +8,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
  - Small XY footprint
  - Great center of mass (COM)
  - (Can be easily made) compatible with a variety of hotends and extruders
- - ~400 g (varies depending on chosen hotend and extruder)
+ - Weighs ~400 g (varies depending on chosen hotend and extruder)
 
 ## Compatibility
 | Component | Support | Notes |
