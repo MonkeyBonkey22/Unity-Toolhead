@@ -1,5 +1,8 @@
-
 # Unity Toolhead
+
+> [!NOTE]
+> This toolhead has a user projects thread in the Monolith discord server.
+
 Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
  - A single 3628 fan and CFD backed ducts provide ample part cooling
  - Small XY footprint
@@ -13,18 +16,24 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |Rails|MGN12H|N/A|
 |Belt Path|Monolith|N/A|
 |Belts|6-10mm|N/A|
-|Hotend|DAV and Chube Air|These are the only officially supported hotends, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
-|Extruder|Orbiter 2.5|These are the only officially supported extruders, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
+|Hotend / Extruder|See below|These are the only officially supported hotends, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
 |Probes|Cartographer / Beacon|Support for other probes not planned.|
+- Hotends:
+	- Chube air
+	- Dragon Ace Volcano
+- Extruders:
+	- Sherpa Mini (No K-Face)
+	- Orbiter 2.5 (With braces)
 
 ## What files do I download?
 - Instead of having a different STL for every single combination,  there is a .step file that corresponds to each different hotend.
 	- The .step file includes a modified "main body" and "core", and a modified fan duct if necessary (if not, just use the standard fan duct).
 - Users shall download the .step file for their hotend, and then also download the cut tool for their extruder of choice, and they shall use the cut tool to create the geometry necessary to support their extruder of choice.
 - Why did I do this?
-	- This system reduces the amount of files I must export each update; extruder cut tools should be good to use regardless of what version of the main body you are using.
+	- This system drastically reduces the amount of files I must manage and export each update. Extruder cut tools should be good to use regardless of what version of the main body you are using.
 
 ## BOM
+Note: All M3 washers have an OD of 7.
 |Component|Qty|Purpose / Notes
 |--|--|--
 |Hotend of Choice|1|See below for what bolts to use
@@ -55,8 +64,9 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - M3x35 SHCS (x4)
 	 - M3 Washer (x4)
 	 - M3x12 SHCS (x2)
-----
+
 ## Thanks to:
 [Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration
-[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure "inspiration"
+[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration
 Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)
+Everyone who has given feedback
