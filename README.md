@@ -47,6 +47,8 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - Printed Braces (x1)
 	 - M3 Hex Nut (x1)
 	 - M3 Washer (x1)
+  - Sherpa Mini
+  	 - M3x12 SHCS (x2)
 
 ### Hotend & HEF Mounting
  - Chube Air
