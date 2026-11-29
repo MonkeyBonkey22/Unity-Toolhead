@@ -1,2 +1,50 @@
-# Unity-Toolhead
-Performance-oriented toolhead
+# Unity Toolhead
+Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
+ - A single 3628 fan and CFD backed ducts provide ample part cooling
+ - Small XY footprint
+ - Great center of mass (COM)
+ - (Can be easily made) compatible with a variety of hotends and extruders
+
+## Compatibility
+| Component | Support | Notes |
+|--|--|--|
+|Rails|MGN12H|N/A|
+|Belt Path|Monolith|N/A|
+|Belts|6-10mm|N/A|
+|Hotend|DAV and Chube Air|These are the only officially supported hotends, more can come with later releases. User-mods may be available.|
+|Extruder|Orbiter 2.5|These are the only officially supported extruders, more can come with later releases. User-mods may be available.|
+|Probes|Cartographer / Beacon|Support for other probes not planned.|
+
+## BOM
+|Component|Qty|Purpose / Notes
+|--|--|--
+|Hotend of Choice|1|See below for what bolts to use
+|Extruder of Choice|1|See below for what bolts to use
+|M3x16 SHCS|2|Belt clamps
+|M3x40 SHCS|4|3628 fan & duct mounting
+|M3x20 SHCS|4|Main body to MGN12H
+|M3x12 SHCS|3|HEF Mount / Probe mount
+|M2.5x14 SHCS|4|HEF Mounting
+|M2.5 OD4 Heatset Insert|4|HEF Mounting
+|M3 OD5 L4 Heatset Insert|11|PC fan / Probe / HEF
+|M3 Square Nuts|2|Belt clamps
+
+### Extruder Mounting
+ - Orbiter 2.X
+	 - M3 Square Nuts (x4)
+	 - M3x16 SHCS (x4)
+	 - M3x35 SHCS (x1)
+	 - M3x20 BHCS (x1)
+	 - Printed Braces (x1)
+	 - M3 Hex Nut (x1)
+	 - M3 Washer (x1)
+
+### Hotend Mounting
+ - Chube Air
+	 - M3x35 SHCS (x4)
+	 - M3 Washer (x4)
+----
+## Thanks to:
+[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration
+[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure "inspiration"
+Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)
