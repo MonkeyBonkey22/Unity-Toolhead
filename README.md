@@ -1,10 +1,11 @@
+
 # Unity Toolhead
 Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
  - A single 3628 fan and CFD backed ducts provide ample part cooling
  - Small XY footprint
  - Great center of mass (COM)
  - (Can be easily made) compatible with a variety of hotends and extruders
- - ~400 g
+ - ~400 g (varies depending on chosen hotend and extruder)
 
 ## Compatibility
 | Component | Support | Notes |
@@ -12,9 +13,16 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |Rails|MGN12H|N/A|
 |Belt Path|Monolith|N/A|
 |Belts|6-10mm|N/A|
-|Hotend|DAV and Chube Air|These are the only officially supported hotends, more can come with later releases. User-mods may be available.|
-|Extruder|Orbiter 2.5|These are the only officially supported extruders, more can come with later releases. User-mods may be available.|
+|Hotend|DAV and Chube Air|These are the only officially supported hotends, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
+|Extruder|Orbiter 2.5|These are the only officially supported extruders, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
 |Probes|Cartographer / Beacon|Support for other probes not planned.|
+
+## What files do I download?
+- Instead of having a different STL for every single combination,  there is a .step file that corresponds to each different hotend.
+	- The .step file includes a modified "main body" and "core", and a modified fan duct if necessary (if not, just use the standard fan duct).
+- Users shall download the .step file for their hotend, and then also download the cut tool for their extruder of choice, and they shall use the cut tool to create the geometry necessary to support their extruder of choice.
+- Why did I do this?
+	- This system reduces the amount of files I must export each update; extruder cut tools should be good to use regardless of what version of the main body you are using.
 
 ## BOM
 |Component|Qty|Purpose / Notes
