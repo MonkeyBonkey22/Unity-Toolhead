@@ -6,7 +6,7 @@
 Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
  - A single 3628 fan and CFD backed ducts provide ample part cooling
  - Small XY footprint
- - Great center of mass (COM)
+ - Excellent center of mass (COM)
  - (Can be easily made) compatible with a variety of hotends and extruders
  - Weighs ~400 g (varies depending on chosen hotend and extruder)
 
@@ -66,7 +66,7 @@ Note: All M3 washers have an OD of 7.
 	 - M3x12 SHCS (x2)
 
 ## Thanks to:
-[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration
-[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration
-Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)
-Everyone who has given feedback
+[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration and readme.md inspiration  
+[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration  
+Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)  
+Everyone who has given feedback  
