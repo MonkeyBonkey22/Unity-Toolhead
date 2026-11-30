@@ -6,7 +6,7 @@
 Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
  - A single 3628 fan and CFD backed ducts provide ample part cooling
  - Small XY footprint
- - Great center of mass (COM)
+ - Excellent center of mass (COM)
  - (Can be easily made) compatible with a variety of hotends and extruders
  - Weighs ~400 g (varies depending on chosen hotend and extruder)
 
