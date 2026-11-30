@@ -10,6 +10,9 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
  - (Can be easily made) compatible with a variety of hotends and extruders
  - Weighs ~400 g (varies depending on chosen hotend and extruder)
 
+![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Banner.png)
+![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Toolhead.png)
+
 ## Compatibility
 | Component | Support | Notes |
 |--|--|--|
