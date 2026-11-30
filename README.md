@@ -66,7 +66,7 @@ Note: All M3 washers have an OD of 7.
 	 - M3x12 SHCS (x2)
 
 ## Thanks to:
-[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration and readme.md inspiration
-[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration
-Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)
-Everyone who has given feedback
+[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration and readme.md inspiration  
+[Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration  
+Everyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)  
+Everyone who has given feedback  
