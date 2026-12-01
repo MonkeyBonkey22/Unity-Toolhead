@@ -41,6 +41,8 @@ Note: All M3 washers have an OD of 7.
 |--|--|--
 |Hotend of Choice|1|See below for what bolts to use
 |Extruder of Choice|1|See below for what bolts to use
+|3628 axial fan|1|Preferably Delta FFB03612EHNYC
+|2510 axial fan|1|Hotend cooling
 |M3x16 SHCS|2|Belt clamps
 |M3x40 SHCS|4|3628 fan & duct mounting
 |M3x20 SHCS|4|Main body to MGN12H
