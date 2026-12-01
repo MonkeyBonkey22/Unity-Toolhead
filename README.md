@@ -48,7 +48,7 @@ Note: All M3 washers have an OD of 7.
 |M3x20 SHCS|4|Main body to MGN12H
 |M3x12 SHCS|1|Probe mount
 |M2.5x14 SHCS|4|HEF Mounting
-|M2.5 OD4 Heatset Insert|4|HEF Mounting
+|M2.5 OD3.5 Heatset Insert|4|HEF Mounting
 |M3 OD5 L4 Heatset Insert|11|PC fan / Probe / HEF
 |M3 Square Nuts|2|Belt clamps
 
