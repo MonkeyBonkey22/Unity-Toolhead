@@ -10,6 +10,9 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
  - (Can be easily made) compatible with a variety of hotends and extruders
  - Weighs ~400 g (varies depending on chosen hotend and extruder)
 
+![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Banner.png)
+![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Toolhead.png)
+
 ## Compatibility
 | Component | Support | Notes |
 |--|--|--|
@@ -38,12 +41,15 @@ Note: All M3 washers have an OD of 7.
 |--|--|--
 |Hotend of Choice|1|See below for what bolts to use
 |Extruder of Choice|1|See below for what bolts to use
+|3628 axial fan|1|Preferably Delta FFB03612EHNYC
+|2510 axial fan|1|Hotend cooling
 |M3x16 SHCS|2|Belt clamps
 |M3x40 SHCS|4|3628 fan & duct mounting
 |M3x20 SHCS|4|Main body to MGN12H
-|M3x12 SHCS|1|Probe mount
+|M3x12 SHCS|1|Probe mount brace
+|M3x6 Ultra Low Profile SHCS|2|Probe mounting
 |M2.5x14 SHCS|4|HEF Mounting
-|M2.5 OD4 Heatset Insert|4|HEF Mounting
+|M2.5 OD3.5 Heatset Insert|4|HEF Mounting
 |M3 OD5 L4 Heatset Insert|11|PC fan / Probe / HEF
 |M3 Square Nuts|2|Belt clamps
 
