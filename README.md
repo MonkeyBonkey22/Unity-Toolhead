@@ -1,7 +1,7 @@
 # Unity Toolhead
 
 > [!NOTE]
-> This toolhead has a user projects thread in the Monolith discord server.
+> This toolhead has a user projects thread in the Monolith discord server. If you have any comments or feedback feel free to talk.
 
 Unity is a toolhead that aims to provide a good balance of compatibility and performance with minimal build volume loss.
  - A single 3628 fan and CFD backed ducts provide ample part cooling
