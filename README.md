@@ -8,7 +8,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
  - Small XY footprint
  - Excellent center of mass (COM)
  - (Can be easily made) compatible with a variety of hotends and extruders
- - Weighs ~400 g (varies depending on chosen hotend and extruder)
+ - Weighs ~400 g (depends...)  
 
 ![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Banner.png)
 ![](https://github.com/MonkeyBonkey22/Unity-Toolhead/blob/1a11ffeed84080dba150b9ec02293266f9b2575a/Images/Toolhead.png)
@@ -32,11 +32,13 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 - Instead of having a different STL for every single combination,  there is a .step file that corresponds to each different hotend.
 	- The .step file includes a modified "main body" and "core", and a modified fan duct if necessary (if not, just use the standard fan duct).
 - Users shall download the .step file for their hotend, and then also download the cut tool for their extruder of choice, and they shall use the cut tool to create the geometry necessary to support their extruder of choice.
-- Why did I do this?
-	- This system drastically reduces the amount of files I must manage and export each update. Extruder cut tools should be good to use regardless of what version of the main body you are using.
+	- Why did I do this?
+		- This system drastically reduces the amount of files I must manage and export each update. Extruder cut tools should be good to use regardless of what version of the main body you are using.
 
 ## BOM
-Note: All M3 washers have an OD of 7.
+- I recommend using M3 OD7 washers where you can. Bolts used on the extruder may not have enough space for M3 OD7 washers, this is intentional because there is not much clearance for washers anyway.
+- Check the CAD to see how things go together.  
+
 |Component|Qty|Purpose / Notes
 |--|--|--
 |Hotend of Choice|1|See below for what bolts to use
