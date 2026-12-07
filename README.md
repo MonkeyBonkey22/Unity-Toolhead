@@ -28,6 +28,9 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	- Sherpa Mini (No K-Face)
 	- Orbiter 2.5 (With braces)
 
+> [!CAUTION]
+> This toolhead WILL collide with the rear leadscrew on a stock Voron Trident Z assembly. 
+
 ## What files do I download?
 - Instead of having a different STL for every single combination,  there is a .step file that corresponds to each different hotend.
 	- The .step file includes a modified "main body" and "core", and a modified fan duct if necessary (if not, just use the standard fan duct).
