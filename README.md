@@ -45,7 +45,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 - Calibrate shrinkage, dimensions are tighter compared to Voron parts.
 
 ## BOM
-- I recommend using M3 OD7 washers where you can. Bolts used on the extruder may not have enough space for M3 OD7 washers, this is intentional because there is not much clearance for washers anyway.
+- I recommend using M3 OD7 washers everywhere you can. Bolts used on the extruder may not have enough space for M3 OD7 washers, this is intentional because there is not much clearance for washers anyway.
 - Check the CAD to see how things go together.  
 
 |Component|Qty|Purpose / Notes
