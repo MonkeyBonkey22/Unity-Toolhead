@@ -38,6 +38,12 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	- Why did I do this?
 		- This system drastically reduces the amount of files I must manage and export each update. Extruder cut tools should be good to use regardless of what version of the main body you are using.
 
+## Printing
+- Minimum 4 walls, 4 shell layers, 30% infill.
+- Preferably something fiber filled.
+- PET-CF (**annealed**) is a great choice.
+- Calibrate shrinkage, dimensions are tighter compared to Voron parts.
+
 ## BOM
 - I recommend using M3 OD7 washers where you can. Bolts used on the extruder may not have enough space for M3 OD7 washers, this is intentional because there is not much clearance for washers anyway.
 - Check the CAD to see how things go together.  
