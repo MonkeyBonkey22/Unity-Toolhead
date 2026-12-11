@@ -75,11 +75,17 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - M3 Washer (x1)
   - Sherpa Mini
   	 - M3x12 SHCS (x2)
+	 - M3 Square Nut (x2)
+ 	 - M3 Washer (x2)
 
 ### Hotend & HEF Mounting
  - Chube Air
 	 - M3x35 SHCS (x4)
 	 - M3 Washer (x4)
+	 - M3x12 SHCS (x2)
+  - Dragon Ace Volcano
+	 - M2.5x40 SHCS (x4)
+ 	 - M2.5 Washer (x4)
 	 - M3x12 SHCS (x2)
 
 ## Thanks to:
