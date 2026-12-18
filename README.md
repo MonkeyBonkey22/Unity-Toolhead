@@ -61,7 +61,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |M3x6 Ultra Low Profile SHCS|2|Probe mounting
 |M2.5x14 SHCS|4|HEF Mounting
 |M2.5 OD3.5 Heatset Insert|4|HEF Mounting
-|M3 OD5 L4 Heatset Insert|11|PC fan / Probe / HEF
+|M3 OD5 L4 Heatset Insert|10|PC fan / Probe / HEF
 |M3 Square Nuts|2|Belt clamps
 
 ### Extruder Mounting
