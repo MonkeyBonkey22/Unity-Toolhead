@@ -89,7 +89,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - M3x12 SHCS (x2)
 
 ## Thanks to:
-[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct inspiration and readme.md inspiration  
+[Trinity](https://github.com/WV-design/Trinity-toolhead/) for the duct, naming, and readme.md structure inspiration  
 [Dreadnaught](https://github.com/Thescarecow/Dreadnaught-Toolhead/) for the core structure inspiration  
 HydroGucci for well appreciated testing and feedback  
 Anyone who helped in the making of [P4T](https://github.com/MonkeyBonkey22/P4T)  
