@@ -23,7 +23,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |Probes|Cartographer / Beacon|Support for other probes not planned.|
 - Hotends:
 	- Chube Air
-	- Chube Compact (Files not out yet)
+	- Chube Compact
 	- Dragon Ace Volcano
 - Extruders:
 	- Sherpa Mini (No K-Face)
@@ -50,7 +50,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 - Check the CAD to see how things go together.  
 
 |Component|Qty|Purpose / Notes
-|--|--|--
+|--|--|--|
 |Hotend of Choice|1|See below for what bolts to use
 |Extruder of Choice|1|See below for what bolts to use
 |3628 axial fan|1|Preferably Delta FFB03612EHNYC
@@ -84,7 +84,7 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 	 - M3x35 SHCS (x4)
 	 - M3 Washer (x4)
 	 - M3x12 SHCS (x2)
- - Chube Compact (Files not out yet)
+ - Chube Compact 
 	 - M3x50 SHCS (x4)
 	 - M3 Washer (x4)
 	 - M3x12 SHCS (x2)
