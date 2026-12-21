@@ -22,7 +22,8 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 |Hotend / Extruder|See below|These are the only officially supported hotends, more can come with later releases. User-mods may be available, but performance is not guaranteed.|
 |Probes|Cartographer / Beacon|Support for other probes not planned.|
 - Hotends:
-	- Chube air
+	- Chube Air
+	- Chube Compact (Files not out yet)
 	- Dragon Ace Volcano
 - Extruders:
 	- Sherpa Mini (No K-Face)
@@ -81,6 +82,10 @@ Unity is a toolhead that aims to provide a good balance of compatibility and per
 ### Hotend & HEF Mounting
  - Chube Air
 	 - M3x35 SHCS (x4)
+	 - M3 Washer (x4)
+	 - M3x12 SHCS (x2)
+ - Chube Compact (Files not out yet)
+	 - M3x50 SHCS (x4)
 	 - M3 Washer (x4)
 	 - M3x12 SHCS (x2)
   - Dragon Ace Volcano
